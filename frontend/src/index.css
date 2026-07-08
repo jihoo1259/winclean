@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #e5eefb;
+  background:
+    radial-gradient(circle at top left, rgba(61, 217, 180, 0.25), transparent 35%),
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.2), transparent 32%),
+    linear-gradient(135deg, #020617 0%, #0f172a 48%, #020617 100%);
+  font-family: "IBM Plex Sans KR", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}

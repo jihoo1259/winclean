@@ -1,0 +1,34 @@
+[
+  {
+    "id": "KISA-2019-Q2-BLUEKEEP",
+    "title": "RDP 원격 코드 실행 취약점",
+    "keyword": "CVE-2019-0708",
+    "risk": "high",
+    "check": "RDP 활성화 여부, Windows Update 상태",
+    "recommend": "RDP를 사용하지 않으면 비활성화하고 Windows 보안 업데이트를 적용"
+  },
+  {
+    "id": "KISA-2019-Q2-NOTEPAD",
+    "title": "Windows 기본 프로그램 취약점 가능성",
+    "keyword": "메모장 취약점",
+    "risk": "medium",
+    "check": "Windows 빌드 및 업데이트 상태",
+    "recommend": "최신 Windows 보안 패치 적용"
+  },
+  {
+    "id": "KISA-2019-Q2-RANSOMWARE",
+    "title": "랜섬웨어 유포 위험",
+    "keyword": "Clop 랜섬웨어",
+    "risk": "high",
+    "check": "Defender 상태, 백업 설정, 의심 시작프로그램",
+    "recommend": "Defender 활성화, 백업 설정, 의심 시작프로그램 점검"
+  },
+  {
+    "id": "KISA-2019-Q2-SUPPLYCHAIN",
+    "title": "공급망 공격 위험",
+    "keyword": "ASUS 공급망 공격",
+    "risk": "medium",
+    "check": "OEM 업데이트 프로그램, 제조사 유틸리티 자동실행 여부",
+    "recommend": "불필요한 OEM 자동 업데이트 프로그램 비활성화"
+  }
+]
